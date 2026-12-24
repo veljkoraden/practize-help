@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_manifest_version": "app-guides-2026-11-24",
-  "source_manifest_sha256": "e63afba0a5a30488e7d938da01dbdade4bb306a317eec6097fc083da9a53a059",
+  "source_manifest_version": "app-guides-2026-12-24",
+  "source_manifest_sha256": "cdefacbce7248401ebd433d2377c8061d323eb40d64862513c93ab176c6daf41",
   "includes_drafts_for_publication": false,
   "deployment_baseurl": "",
   "documents": [
@@ -347,7 +347,7 @@
       "status": "published",
       "url": "https://help.practize.io/help/apps/google-analytics",
       "path": "help/apps/google-analytics.md",
-      "sha256": "ef39bac43762242a6e71fd5be3ba7884324c9f43adcf6aaa48710ab3e54e48b6"
+      "sha256": "d52d90169d489cf5380cc26ec6aeec2b52069bc3826258b6fa9d09d28c807eeb"
     },
     {
       "id": "en.app-google-calendar",
@@ -371,7 +371,7 @@
       "status": "published",
       "url": "https://help.practize.io/help/apps/mailchimp",
       "path": "help/apps/mailchimp.md",
-      "sha256": "212272187e32daec0f91d9cbcca92108585d7d79e6e44da5c128aa607c64719e"
+      "sha256": "593deff30431869e290ff2246fdb2049b23683e70bb124b76d5132f23e2369dd"
     },
     {
       "id": "en.app-memberships",
@@ -475,7 +475,7 @@
       "status": "published",
       "url": "https://help.practize.io/help/apps/zapier",
       "path": "help/apps/zapier.md",
-      "sha256": "328e8f1b3ce0437e7e7679b1f74d93d37c5947252345aa176237c1f2b06cb9c0"
+      "sha256": "b5eb6e69ac43bb22979b5350028a552b03f1b82c14e5ac501098f18501d6c217"
     },
     {
       "id": "en.app-zettle",

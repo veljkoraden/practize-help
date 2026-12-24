@@ -4,36 +4,47 @@ title: "Mailchimp"
 permalink: /help/apps/mailchimp
 canonical_url: https://help.practize.io/help/apps/mailchimp
 corpus_id: en.app-mailchimp
-source_sha256: 212272187e32daec0f91d9cbcca92108585d7d79e6e44da5c128aa607c64719e
+source_sha256: 593deff30431869e290ff2246fdb2049b23683e70bb124b76d5132f23e2369dd
 ---
 
 # Mailchimp
 
-Connect the supported client mailing-list workflow to a selected Mailchimp audience.
+Use Mailchimp to send newsletters to people who have explicitly agreed to receive marketing emails from your practice. Booking an appointment, providing an email address or consenting to treatment does not grant marketing permission.
 
 ## Availability and permissions
 
-Open **Settings → Apps** and find **Mailchimp**. The card's availability, price, connection state and available actions apply to your account. A help article does not activate an app. Ask the owner to review missing access; staff permissions and app availability are separate. Do not use another person's login to bypass a restriction.
+New connections are limited to pilot practices. Open **Settings → Apps → Mailchimp** with permission to manage apps. Existing users can select **Manage Mailchimp** to review or disconnect their connection.
 
 ## Set up
 
-1. Choose Activate, authorize the intended Mailchimp account and return to Practize.
-2. Choose the main list/audience in settings.
-3. Review whether deleting a client should unsubscribe them. Save before enabling related newsletter signup options in public booking or event settings.
-4. Use a consenting test contact to confirm the correct audience and subscription state.
+1. Choose **Connect Mailchimp** and authorize the Mailchimp account for this practice.
+2. Select one **Mailchimp audience**. If the list is empty, create an audience in Mailchimp and reload Practize.
+3. Decide whether to select **Unsubscribe when a client is deactivated**. Choose **Save audience settings**.
+4. Select **Enable audience updates** so Practize can receive changes such as unsubscribes. Check this setting again after reconnecting or changing audiences.
+5. Enable the newsletter option on the public form you use. For appointments, look under **Online Booking → Other → Mailchimp**. Test with an address you control. Leave the option unchecked first, then explicitly opt in and check the confirmation email.
 
 ## Everyday use
 
-Check the audience and actual subscription state before sending campaigns in Mailchimp. Keep mailing-list permission distinct from a client appointment or treatment consent.
+Review **Active client preview** before selecting **Sync eligible clients**.
+
+| Preview | What it means |
+| --- | --- |
+| Consented | The active client has a valid email and recorded permission for this practice and address. |
+| Excluded | The client lacks a matching grant or usable address. |
+| Blocked or unsubscribed | The address has a recorded withdrawal or provider restriction. Sync skips it. |
+
+The preview counts clients, including people already synced. A retry skips exports already acknowledged for this connection and audience. Only the email address is sent for signup. New subscribers must confirm by email. Check their actual status in Mailchimp before sending a campaign.
 
 ## Troubleshooting
 
-If a contact is missing, check their signup choice, selected audience and connection state. A client existing in Practize does not by itself establish a marketing subscription.
+- **Missing subscriber.** Check the audience, the original opt-in and whether the person confirmed. A previous import or Mailchimp membership cannot create permission in Practize.
+- **Withdrawal.** Use **Withdraw email marketing consent** on the client profile when available. A recipient can also unsubscribe in Mailchimp. Changing the audience or reconnecting does not clear a recorded block.
+- **Sync paused.** Local withdrawals still take effect in Practize. Check the audience before your next campaign. If you changed connections or audiences, review outstanding unsubscribes in the previous audience separately.
 
 ## Limits and changes
 
-Deleting or unsubscribing has different effects; review the configured behavior first. [Mailchimp documentation](https://mailchimp.com/developer/marketing/) explains audience concepts, but only the configured Practize sharing flow applies here.
+**Disconnect Mailchimp** stops the connection in Practize. It does not remove contacts or stop campaigns already scheduled in Mailchimp. Review those campaigns and remove obsolete connections in Mailchimp.
 
 ## Related help
 
-Return to [App help](https://help.practize.io/help/) to find related setup guides. Before changing a connected workflow, finish pending work and verify its status in the relevant booking, invoice or client record.
+[Browse all Practize app guides](https://help.practize.io/help/).
